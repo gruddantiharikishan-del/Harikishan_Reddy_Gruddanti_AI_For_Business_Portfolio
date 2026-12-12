@@ -31,4 +31,4 @@ I used generative AI (e.g., Claude) as a learning and productivity aid throughou
 * Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
-[Link to Project on Google](PASTE_YOUR_PUBLIC_GOOGLE_DRIVE_LINK_HERE)
+[Link to Project on Google](https://drive.google.com/drive/folders/1GMdcF0h9fmpmHbQ-lcqdbm8j2vAJejrj)
